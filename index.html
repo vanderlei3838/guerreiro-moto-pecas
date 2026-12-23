@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Guerreiro Moto Peças — Avaré/SP</title>
+<meta name="description" content="Guerreiro Moto Peças em Avaré: peças, óleos, filtros, acessórios e oficina. Aqui sua moto é tratada com respeito!">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+:root{--bg:#070707;--card:#141414;--card2:#1c1a12;--gold:#ffc400;--gold2:#ffdf6b;--txt:#fff;--mut:#c9c2a8;--green:#25d366;--line:#3a331a;--red:#ff3b30}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(900px 500px at 50% -10%,#3a2f00 0,#070707 55%);color:var(--txt);padding-bottom:92px}
+header{position:sticky;top:0;z-index:20;background:rgba(7,7,7,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 14px;display:flex;align-items:center;gap:10px}
+header img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+header b{font-size:17px;letter-spacing:.2px}header small{display:block;color:var(--gold2);font-weight:700}
+.banner{background:linear-gradient(90deg,#ffc400,#ff8a00);color:#111;text-align:center;font-weight:900;padding:9px 12px;font-size:14px}
+main{max-width:760px;margin:0 auto;padding:14px}
+section.page{display:none}section.page.on{display:block;animation:fade .25s}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+.hero{text-align:center;padding:8px 4px 4px}
+.hero .avatar{width:min(78vw,340px);aspect-ratio:1;border-radius:50%;object-fit:cover;border:4px solid var(--gold);box-shadow:0 0 0 8px rgba(255,196,0,.12),0 18px 50px rgba(0,0,0,.7)}
+h1{font-size:34px;margin:14px 0 2px;line-height:1.05}h1 span{color:var(--gold)}
+.slogan{font-size:18px;color:var(--gold2);font-weight:800;margin:6px 0}
+.sub{color:var(--mut);line-height:1.45}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px 0}
+.chip{background:var(--card2);border:1px solid var(--line);border-radius:999px;padding:8px 12px;font-weight:700;font-size:13px}
+.btn{display:block;width:100%;border:0;border-radius:16px;padding:16px;font-size:17px;font-weight:900;cursor:pointer;text-align:center;text-decoration:none;margin:10px 0}
+.btn.gold{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#111;box-shadow:0 8px 24px rgba(255,196,0,.25)}
+.btn.green{background:var(--green);color:#062b16}
+.btn.dark{background:#1d1d1d;color:#fff;border:1px solid var(--line)}
+.btn:active{transform:scale(.985)}
+h2{font-size:23px;margin:24px 0 10px}h2 span{color:var(--gold)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:linear-gradient(180deg,#1a1a1a,#101010);border:1px solid var(--line);border-radius:20px;padding:16px;cursor:pointer;text-align:left;color:#fff;width:100%}
+.card .ico{font-size:34px;display:block;margin-bottom:8px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.5))}
+.card b{font-size:16px;display:block}.card small{color:var(--mut);line-height:1.35;display:block;margin-top:4px}
+.card em{color:var(--gold);font-style:normal;font-weight:900;font-size:13px;display:block;margin-top:9px}
+.info{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;line-height:1.55}
+.info b{color:var(--gold2)}
+.steps{display:grid;gap:10px}.step{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px}
+.step i{font-style:normal;background:var(--gold);color:#111;font-weight:900;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex:0 0 34px}
+input,select,textarea{width:100%;padding:14px;border-radius:14px;border:1px solid var(--line);background:#101010;color:#fff;font-size:16px;margin:6px 0 12px}
+label{font-weight:800;color:var(--gold2);font-size:14px}
+.filters{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px}
+.filters button{flex:0 0 auto;border:1px solid var(--line);background:#151515;color:#fff;border-radius:999px;padding:10px 14px;font-weight:800;cursor:pointer}
+.filters button.on{background:var(--gold);color:#111}
+nav{position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(10,10,10,.97);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,1fr);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+nav button{background:none;border:0;color:#d8d2bd;font-size:11px;font-weight:800;padding:6px 2px;cursor:pointer;border-radius:12px}
+nav button span{display:block;font-size:22px;margin-bottom:2px}
+nav button.on{color:var(--gold);background:rgba(255,196,0,.12)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.78);z-index:50;display:none;align-items:flex-end;justify-content:center}
+.modal.on{display:flex}
+.sheet{background:#151515;border:1px solid var(--line);border-radius:24px 24px 0 0;padding:20px;width:min(760px,100%);max-height:88vh;overflow:auto}
+.sheet h3{font-size:24px;margin:0 0 8px}.sheet p{color:var(--mut);line-height:1.55}
+pre{white-space:pre-wrap;background:#0b0b0b;border:1px dashed var(--gold);border-radius:16px;padding:14px;line-height:1.5;font-family:inherit}
+.pin{display:flex;gap:10px}.pin input{text-align:center;font-size:22px;letter-spacing:8px}
+.subtabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px}
+.subtabs button{flex:0 0 auto;border-radius:999px;border:1px solid var(--line);background:#151515;color:#fff;padding:10px 13px;font-weight:800;cursor:pointer}
+.subtabs button.on{background:var(--gold);color:#111}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px}.kpi{background:var(--card2);border:1px solid var(--line);border-radius:18px;padding:14px}.kpi b{font-size:22px;color:var(--gold);display:block}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:9px 6px;border-bottom:1px solid #2a2a2a;text-align:left}th{color:var(--gold2)}
+.note{font-size:13px;color:var(--mut);line-height:1.45}
+.toast{position:fixed;left:50%;bottom:104px;transform:translateX(-50%);background:var(--gold);color:#111;font-weight:900;padding:12px 16px;border-radius:999px;z-index:80;display:none;max-width:92vw;text-align:center}
+@media(max-width:420px){.grid{grid-template-columns:1fr 1fr}h1{font-size:29px}}
+</style></head><body>
+<header><img src="assets/avatar-guerreiro.jpg" alt="Avatar Guerreiro Moto Peças"><div><b>GUERREIRO <span style="color:var(--gold)">MOTO PEÇAS</span></b><small>Avaré/SP • peças e oficina</small></div></header>
+<div class="banner">⭐ AMOSTRA PARA APROVAÇÃO — app completo de demonstração</div>
+<main>
+<!-- INICIO -->
+<section class="page on" id="p-inicio">
+ <div class="hero">
+  <img class="avatar" src="assets/avatar-guerreiro.jpg" alt="Mascote pistão da Guerreiro Moto Peças">
+  <h1>GUERREIRO<br><span>MOTO PEÇAS</span></h1>
+  <div class="slogan">“Aqui sua moto é tratada com respeito!”</div>
+  <p class="sub">Peças e acessórios para moto é com a gente: <b>peças, óleos, filtros e acessórios</b>, com manutenção e reparação da sua moto.</p>
+  <div class="chips"><span class="chip">📍 Vila Rio Novo — Avaré/SP</span><span class="chip">🕗 Seg a sex 8h–18h</span><span class="chip">🕗 Sáb 8h–14h</span></div>
+  <button class="btn gold" id="installBtn">⬇️ Instalar amostra</button>
+  <a class="btn green" href="https://wa.me/5514988380825?text=Ol%C3%A1%2C%20Guerreiro%20Moto%20Pe%C3%A7as!%20Vim%20pelo%20aplicativo%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">💬 Chamar no WhatsApp (14) 98838-0825</a>
+  <button class="btn dark" onclick="go('orcamento')">🧾 Pedir orçamento de peça ou serviço</button>
+ </div>
+ <h2>⚙️ O que você <span>encontra aqui</span></h2>
+ <div class="grid" id="destaques"></div>
+ <h2>🏁 Como <span>funciona</span></h2>
+ <div class="steps">
+  <div class="step"><i>1</i><div><b>Escolha a peça ou o serviço</b><br><span class="note">Toque no item que você precisa, sem compromisso.</span></div></div>
+  <div class="step"><i>2</i><div><b>Monte o pedido</b><br><span class="note">Informe seu nome, modelo e ano da moto e o que você procura.</span></div></div>
+  <div class="step"><i>3</i><div><b>Receba o orçamento</b><br><span class="note">A loja confirma disponibilidade e valor pelo WhatsApp (14) 98838-0825.</span></div></div>
+  <div class="step"><i>4</i><div><b>Retire ou faça na oficina</b><br><span class="note">Rua Musa, 2610 — Vila Rio Novo, ao lado do Posto de Saúde do Bonsucesso.</span></div></div>
+ </div>
+</section>
+
+<!-- PECAS -->
+<section class="page" id="p-pecas">
+ <h2>🛠️ Peças, acessórios <span>e oficina</span></h2>
+ <p class="sub">Toque em um item para ver detalhes e solicitar orçamento. Valores são confirmados pela loja — aqui não tem preço inventado.</p>
+ <input id="busca" type="search" placeholder="🔎 Buscar: óleo, filtro, freio, elétrica...">
+ <div class="filters" id="filtros"></div>
+ <div class="grid" id="catalogo"></div>
+ <p class="note" id="semResultado" style="display:none">Nenhum item encontrado nessa busca. Chame no WhatsApp que a loja procura pra você.</p>
+</section>
+
+<!-- ORCAMENTO -->
+<section class="page" id="p-orcamento">
+ <h2>🧾 Pedir <span>orçamento</span></h2>
+ <p class="sub">Preencha e veja a mensagem pronta. Nesta amostra, nada é enviado nem salvo — é só a prévia de como o pedido chega organizado.</p>
+ <label>Seu nome</label><input id="f-nome" placeholder="Ex.: João Silva" autocomplete="name">
+ <label>Sua moto (modelo e ano)</label><input id="f-moto" placeholder="Ex.: Honda CG 160 — 2022">
+ <label>O que você precisa?</label>
+ <select id="f-item"></select>
+ <label>Detalhes</label><textarea id="f-detalhe" rows="3" placeholder="Ex.: preciso trocar o relé de pisca, a moto às vezes não pega..."></textarea>
+ <button class="btn gold" onclick="previa()">👀 Ver mensagem pronta</button>
+ <div id="previaBox" style="display:none"><pre id="previaTxt"></pre>
+ <button class="btn dark" onclick="copiarPrevia()">📋 Copiar mensagem</button>
+ <p class="note">Amostra: o envio de verdade é liberado no app completo após o fechamento.</p></div>
+</section>
+
+<!-- CONTATO -->
+<section class="page" id="p-contato">
+ <h2>📍 Contato e <span>localização</span></h2>
+ <div class="info">
+  <p><b>🏍️ Guerreiro Moto Peças</b><br>Rua Musa, 2610 — Vila Rio Novo<br>Avaré/SP — CEP 18701-751<br><span class="note">Ao lado do Posto de Saúde do Bonsucesso</span></p>
+  <p><b>🕗 Horário</b><br>Segunda a sexta: 8h às 18h<br>Sábado: 8h às 14h</p>
+  <p><b>💬 WhatsApp</b><br>(14) 98838-0825</p>
+ </div>
+ <a class="btn green" href="https://wa.me/5514988380825?text=Ol%C3%A1%2C%20Guerreiro%20Moto%20Pe%C3%A7as!%20Vim%20pelo%20aplicativo." target="_blank" rel="noopener">💬 WhatsApp da loja</a>
+ <a class="btn gold" href="https://www.google.com/maps/search/?api=1&query=Guerreiro+Moto+Pe%C3%A7as+Rua+Musa+2610+Vila+Rio+Novo+Avar%C3%A9+SP" target="_blank" rel="noopener">🗺️ Traçar rota até a loja</a>
+ <a class="btn dark" href="tel:+5514988380825">📞 Ligar para a loja</a>
+ <a class="btn dark" href="https://www.facebook.com/marcelo.guerreiro.54540" target="_blank" rel="noopener">📘 Facebook da Guerreiro Moto Peças</a>
+ <button class="btn dark" onclick="compartilhar()">🔗 Compartilhar este aplicativo</button>
+</section>
+
+<!-- ADMIN -->
+<section class="page" id="p-admin">
+ <h2>🔐 Administração <span>da loja</span></h2>
+ <div id="pinBox">
+  <p class="sub">Área do dono. Nesta amostra, o PIN de demonstração é <b>1234</b>.</p>
+  <div class="pin"><input id="pin" inputmode="numeric" maxlength="4" placeholder="••••"><button class="btn gold" style="width:auto;margin:6px 0" onclick="entrar()">Entrar</button></div>
+ </div>
+ <div id="adminBox" style="display:none">
+  <p class="note">⭐ Gestão de amostra: os dados abaixo são de demonstração e <b>não ficam salvos</b>. No app completo, clientes, pedidos, financeiro e estoque ficam guardados de verdade.</p>
+  <div class="subtabs" id="subtabs"></div>
+  <div id="adminContent"></div>
+ </div>
+</section>
+</main>
+
+<nav>
+ <button class="on" data-p="inicio" onclick="go('inicio')"><span>🏠</span>Início</button>
+ <button data-p="pecas" onclick="go('pecas')"><span>🛠️</span>Peças</button>
+ <button data-p="orcamento" onclick="go('orcamento')"><span>🧾</span>Orçamento</button>
+ <button data-p="contato" onclick="go('contato')"><span>📍</span>Contato</button>
+ <button data-p="admin" onclick="go('admin')"><span>🔐</span>Administração</button>
+</nav>
+
+<div class="modal" id="modal"><div class="sheet">
+ <h3 id="m-title"></h3><p id="m-desc"></p>
+ <button class="btn gold" id="m-orc">🧾 Solicitar orçamento deste item</button>
+ <a class="btn green" href="https://wa.me/5514988380825?text=Ol%C3%A1%2C%20Guerreiro%20Moto%20Pe%C3%A7as!%20Vim%20pelo%20aplicativo%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">💬 Falar com a loja no WhatsApp</a>
+ <button class="btn dark" onclick="fecharModal()">Fechar</button>
+</div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+const ITENS=[
+ {cat:'Peças',ico:'⚙️',nome:'Peças para moto',desc:'Peças novas para motocicletas e motonetas. Informe modelo e ano da sua moto para a loja confirmar a peça certa e o valor.'},
+ {cat:'Óleos',ico:'🛢️',nome:'Óleos',desc:'Óleo para o motor da sua moto, com troca na oficina. A loja confirma o tipo ideal para o seu modelo e o valor no orçamento.'},
+ {cat:'Filtros',ico:'🧽',nome:'Filtros',desc:'Filtros para a manutenção em dia da sua moto. Informe o modelo e ano para confirmar disponibilidade e valor.'},
+ {cat:'Acessórios',ico:'🧤',nome:'Acessórios',desc:'Acessórios para você e para a sua moto. Chame no WhatsApp e a loja mostra o que tem na prateleira.'},
+ {cat:'Oficina',ico:'🔧',nome:'Manutenção e reparação',desc:'Manutenção e reparação de motocicletas e motonetas na oficina da Guerreiro. Descreva o problema e receba o orçamento.'},
+ {cat:'Oficina',ico:'🔩',nome:'Revisão da moto',desc:'Revisão para rodar tranquilo: a loja avalia a moto e passa o orçamento antes de mexer, sem surpresa.'},
+ {cat:'Elétrica',ico:'⚡',nome:'Elétrica da moto',desc:'Manutenção e reparação elétrica: relé de pisca, fusível queimando, moto que às vezes não pega e outros defeitos elétricos.'},
+ {cat:'Peças',ico:'🛞',nome:'Pneus e rodas',desc:'Consulte pneus e itens de roda para o seu modelo. Disponibilidade e valor confirmados pela loja no orçamento.'},
+ {cat:'Peças',ico:'🛑',nome:'Freios',desc:'Itens de freio para a sua segurança. Informe modelo e ano da moto para a loja confirmar a peça e o valor.'},
+ {cat:'Acessórios',ico:'🪖',nome:'Capacetes e proteção',desc:'Consulte capacetes e itens de proteção disponíveis na loja pelo WhatsApp.'},
+];
+const CATS=['Tudo','Peças','Óleos','Filtros','Acessórios','Oficina','Elétrica'];
+let catAtual='Tudo', itemModal='';
+function cardHTML(it){return `<button class="card" onclick="abrirItem('${it.nome.replace(/'/g,"\\'")}')"><span class="ico">${it.ico}</span><b>${it.nome}</b><small>${it.desc}</small><em>Solicitar orçamento ›</em></button>`}
+function renderCatalogo(){
+ const q=(document.getElementById('busca').value||'').toLowerCase();
+ const lista=ITENS.filter(i=>(catAtual==='Tudo'||i.cat===catAtual)&&(i.nome+' '+i.cat+' '+i.desc).toLowerCase().includes(q));
+ document.getElementById('catalogo').innerHTML=lista.map(cardHTML).join('');
+ document.getElementById('semResultado').style.display=lista.length?'none':'block';
+}
+document.getElementById('filtros').innerHTML=CATS.map(c=>`<button class="${c==='Tudo'?'on':''}" onclick="filtrar('${c}',this)">${c}</button>`).join('');
+function filtrar(c,el){catAtual=c;document.querySelectorAll('#filtros button').forEach(b=>b.classList.remove('on'));el.classList.add('on');renderCatalogo()}
+document.getElementById('busca').addEventListener('input',renderCatalogo);
+document.getElementById('destaques').innerHTML=ITENS.slice(0,6).map(cardHTML).join('');
+renderCatalogo();
+document.getElementById('f-item').innerHTML=ITENS.map(i=>`<option>${i.nome}</option>`).join('')+'<option>Outro (descrever nos detalhes)</option>';
+function abrirItem(nome){const it=ITENS.find(i=>i.nome===nome);if(!it)return;itemModal=nome;
+ document.getElementById('m-title').textContent=it.ico+' '+it.nome;
+ document.getElementById('m-desc').textContent=it.desc+' Solicite o orçamento: a loja confirma disponibilidade e valor pelo WhatsApp.';
+ document.getElementById('modal').classList.add('on');}
+function fecharModal(){document.getElementById('modal').classList.remove('on')}
+document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')fecharModal()});
+document.getElementById('m-orc').onclick=()=>{fecharModal();document.getElementById('f-item').value=itemModal;go('orcamento');toast('Item escolhido: '+itemModal)};
+function go(p){document.querySelectorAll('.page').forEach(s=>s.classList.remove('on'));document.getElementById('p-'+p).classList.add('on');
+ document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.p===p));window.scrollTo({top:0,behavior:'smooth'})}
+function toast(t){const el=document.getElementById('toast');el.textContent=t;el.style.display='block';setTimeout(()=>el.style.display='none',3200)}
+function previa(){
+ const nome=document.getElementById('f-nome').value.trim()||'(seu nome)';
+ const moto=document.getElementById('f-moto').value.trim()||'(modelo e ano da moto)';
+ const item=document.getElementById('f-item').value;
+ const det=document.getElementById('f-detalhe').value.trim();
+ const msg=`Olá, Guerreiro Moto Peças! 🏍️\nSou ${nome}. Minha moto: ${moto}.\nPreciso de: ${item}.${det?'\nDetalhes: '+det:''}\nPode me passar o orçamento, por favor? Vim pelo aplicativo.`;
+ document.getElementById('previaTxt').textContent=msg;
+ document.getElementById('previaBox').style.display='block';
+ document.getElementById('previaBox').scrollIntoView({behavior:'smooth'});
+}
+function copiarPrevia(){const t=document.getElementById('previaTxt').textContent;
+ if(navigator.clipboard){navigator.clipboard.writeText(t).then(()=>toast('✅ Mensagem copiada!')).catch(()=>toast('Segure o texto para copiar'))}
+ else toast('Segure o texto para copiar');}
+function compartilhar(){const dados={title:'Guerreiro Moto Peças',text:'🏍️ Guerreiro Moto Peças — Avaré/SP. Peças, óleos, filtros, acessórios e oficina: ',url:location.href};
+ if(navigator.share)navigator.share(dados).catch(()=>{});
+ else if(navigator.clipboard)navigator.clipboard.writeText(dados.text+dados.url).then(()=>toast('✅ Link copiado para compartilhar!'));}
+
+/* Administração demo (não persiste) */
+let clientes=[{nome:'Cliente exemplo 1',moto:'CG 160 — 2022',tel:'(14) 90000-0001'},{nome:'Cliente exemplo 2',moto:'Biz 125 — 2020',tel:'(14) 90000-0002'}];
+let pedidos=[{cliente:'Cliente exemplo 1',item:'Troca de óleo',status:'Aguardando'},{cliente:'Cliente exemplo 2',item:'Elétrica — relé de pisca',status:'Na oficina'}];
+let financeiro=[{desc:'Serviço oficina (exemplo)',valor:150},{desc:'Peça vendida (exemplo)',valor:80}];
+let estoque=[{item:'Óleo de motor (exemplo)',qtd:24},{item:'Filtro (exemplo)',qtd:12},{item:'Relé de pisca (exemplo)',qtd:6}];
+const SUBS=['Resumo','Clientes','Pedidos/Agenda','Financeiro','Estoque','Relatórios'];
+let subAtual='Resumo';
+function entrar(){if(document.getElementById('pin').value==='1234'){document.getElementById('pinBox').style.display='none';document.getElementById('adminBox').style.display='block';renderSubtabs();renderAdmin();toast('✅ Bem-vindo à Administração (amostra)')}else toast('❌ PIN errado. Na amostra é 1234')}
+function renderSubtabs(){document.getElementById('subtabs').innerHTML=SUBS.map(s=>`<button class="${s===subAtual?'on':''}" onclick="subAtual='${s}';renderSubtabs();renderAdmin()">${s}</button>`).join('')}
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+function renderAdmin(){
+ const c=document.getElementById('adminContent');const total=financeiro.reduce((a,f)=>a+f.valor,0);
+ if(subAtual==='Resumo')c.innerHTML=`<div class="kpis"><div class="kpi"><b>${clientes.length}</b>Clientes (amostra)</div><div class="kpi"><b>${pedidos.length}</b>Pedidos/Agenda</div><div class="kpi"><b>${brl(total)}</b>Financeiro (amostra)</div><div class="kpi"><b>${estoque.reduce((a,e)=>a+e.qtd,0)}</b>Itens em estoque</div></div><p class="note">Resumo automático da gestão. Dados de demonstração.</p>`;
+ else if(subAtual==='Clientes')c.innerHTML=`<table><tr><th>Nome</th><th>Moto</th><th>Telefone</th></tr>${clientes.map(x=>`<tr><td>${x.nome}</td><td>${x.moto}</td><td>${x.tel}</td></tr>`).join('')}</table>
+  <label>Nome do cliente</label><input id="a-nome" placeholder="Nome"><label>Moto</label><input id="a-moto" placeholder="Modelo e ano"><label>Telefone/WhatsApp</label><input id="a-tel" placeholder="(14) 9....">
+  <button class="btn gold" onclick="addCliente()">➕ Adicionar cliente (amostra)</button>`;
+ else if(subAtual==='Pedidos/Agenda')c.innerHTML=`<table><tr><th>Cliente</th><th>Pedido</th><th>Status</th></tr>${pedidos.map(x=>`<tr><td>${x.cliente}</td><td>${x.item}</td><td>${x.status}</td></tr>`).join('')}</table>
+  <label>Cliente</label><input id="a-pcli" placeholder="Nome"><label>Pedido/serviço</label><input id="a-pitem" placeholder="Ex.: revisão">
+  <button class="btn gold" onclick="addPedido()">➕ Adicionar pedido (amostra)</button>`;
+ else if(subAtual==='Financeiro')c.innerHTML=`<table><tr><th>Descrição</th><th>Valor</th></tr>${financeiro.map(x=>`<tr><td>${x.desc}</td><td>${brl(x.valor)}</td></tr>`).join('')}<tr><td><b>Total</b></td><td><b>${brl(total)}</b></td></tr></table>
+  <label>Descrição</label><input id="a-fdesc" placeholder="Ex.: troca de óleo"><label>Valor (R$)</label><input id="a-fvalor" inputmode="decimal" placeholder="0,00">
+  <button class="btn gold" onclick="addFin()">➕ Lançar (amostra)</button>`;
+ else if(subAtual==='Estoque')c.innerHTML=`<table><tr><th>Item</th><th>Quantidade</th></tr>${estoque.map(x=>`<tr><td>${x.item}</td><td>${x.qtd}</td></tr>`).join('')}</table>
+  <label>Item</label><input id="a-eitem" placeholder="Ex.: filtro de ar"><label>Quantidade</label><input id="a-eqtd" inputmode="numeric" placeholder="0">
+  <button class="btn gold" onclick="addEstoque()">➕ Adicionar ao estoque (amostra)</button>`;
+ else c.innerHTML=`<div class="info"><p><b>📊 Relatório da amostra</b></p><p>Clientes cadastrados: <b>${clientes.length}</b><br>Pedidos na agenda: <b>${pedidos.length}</b><br>Total financeiro lançado: <b>${brl(total)}</b><br>Itens em estoque: <b>${estoque.reduce((a,e)=>a+e.qtd,0)}</b></p><p class="note">No app completo, o relatório sai com os dados reais da loja, por período.</p></div>`;
+}
+function addCliente(){const n=document.getElementById('a-nome').value.trim();if(!n)return toast('Digite o nome');clientes.push({nome:n,moto:document.getElementById('a-moto').value||'—',tel:document.getElementById('a-tel').value||'—'});renderAdmin();toast('✅ Cliente adicionado (amostra, não salva)')}
+function addPedido(){const n=document.getElementById('a-pcli').value.trim();if(!n)return toast('Digite o cliente');pedidos.push({cliente:n,item:document.getElementById('a-pitem').value||'—',status:'Aguardando'});renderAdmin();toast('✅ Pedido adicionado (amostra, não salva)')}
+function addFin(){const d=document.getElementById('a-fdesc').value.trim();const v=parseFloat((document.getElementById('a-fvalor').value||'0').replace(',','.'));if(!d||!v)return toast('Preencha descrição e valor');financeiro.push({desc:d,valor:v});renderAdmin();toast('✅ Lançado (amostra, não salva)')}
+function addEstoque(){const i=document.getElementById('a-eitem').value.trim();const q=parseInt(document.getElementById('a-eqtd').value||'0');if(!i||!q)return toast('Preencha item e quantidade');estoque.push({item:i,qtd:q});renderAdmin();toast('✅ Estoque atualizado (amostra, não salva)')}
+
+/* Instalar */
+let deferred=null;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferred=e});
+document.getElementById('installBtn').onclick=async()=>{
+ if(deferred){deferred.prompt();await deferred.userChoice;deferred=null}
+ else toast('📲 No Chrome: toque nos ⋮ e em “Instalar aplicativo”. Se abriu dentro do WhatsApp, abra o link no Chrome primeiro.');
+};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script></body></html>
